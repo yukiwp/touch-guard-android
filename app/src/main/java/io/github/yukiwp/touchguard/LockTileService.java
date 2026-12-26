@@ -25,6 +25,11 @@ public final class LockTileService extends TileService {
         if (Build.VERSION.SDK_INT >= 34) {
             PendingIntent pending = PendingIntent.getActivity(this, 1, intent, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
             startActivityAndCollapse(pending);
-        } else startActivityAndCollapse(intent);
+        } else launchLegacy(intent);
     }
+    // Only invoked on API 26-33; the PendingIntent overload was added in API 34.
+    // AGP 8.9 lint does not account for the SDK guard for this specific check.
+    @android.annotation.SuppressLint("StartActivityAndCollapseDeprecated")
+    @SuppressWarnings("deprecation")
+    private void launchLegacy(Intent intent) { startActivityAndCollapse(intent); }
 }
