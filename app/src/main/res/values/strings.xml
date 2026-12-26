@@ -1,0 +1,32 @@
+<resources>
+<string name="app_name">Touch Guard</string>
+<string name="tile_label">タッチロック</string>
+<string name="intro">動画を見る時間を、誤タッチから守る</string>
+<string name="description">一筆書きを登録し、動画の再生後にクイック設定タイルからロックします。画面に同じ形を描いて指を離すと解除できます。</string>
+<string name="permission_explanation">他のアプリへのタッチを遮断するため「他のアプリの上に重ねて表示」の許可が必要です。画面内容や動画は読み取りません。</string>
+<string name="overlay_permission">重ね合わせ表示を許可</string>
+<string name="notification_permission">ロック状態の通知を許可</string>
+<string name="add_tile">クイック設定にタイルを追加</string>
+<string name="tile_manual">通知パネルを2回下ろし、編集から「タッチロック」を追加してください。</string>
+<string name="record">解除ジェスチャーを登録・変更</string>
+<string name="record_instruction">この枠に好きな形を一筆書きしてください。指を離すと登録します。</string>
+<string name="saved">登録しました。枠内に描いて解除判定を試せます。</string>
+<string name="matched">一致しました。この形で解除できます。</string>
+<string name="not_matched">不一致です。もう一度描いてください。</string>
+<string name="draw_stroke">指を少し動かして線を描いてください。</string>
+<string name="ready">登録済み · この枠でジェスチャーをテストできます</string>
+<string name="not_ready">未登録 · 登録ボタンを押してください</string>
+<string name="start">3秒後にロック（動作確認）</string>
+<string name="starting">3秒後にロックします。電源ボタンで画面を消すと終了します。</string>
+<string name="need_setup">重ね合わせ権限とジェスチャー登録を先に設定してください。</string>
+<string name="lock_failed">ロックを開始できませんでした。権限を確認して再度お試しください。</string>
+<string name="locked">ロック中</string>
+<string name="draw_to_unlock">登録した形を描いて指を離すと解除。消灯でも終了します。</string>
+<string name="channel">タッチロックの状態</string>
+<string name="limits">音量・電源ボタンはそのまま使用できます。通知領域やホーム操作は完全には防げません。重ね合わせを禁止する画面では動作しません。</string>
+<string name="privacy">通信・広告・アカウント登録なし。登録ジェスチャーはこの端末内だけに保存します。ロックが解除できない場合は電源ボタンで画面を消してください。</string>
+<string name="stroke_area">一筆書きジェスチャー入力欄</string>
+<string name="tile_active">画面消灯で終了</string>
+<string name="tile_idle">タップして開始</string>
+<string name="tile_added">タイルの追加を要求しました。表示された確認画面で追加してください。</string>
+</resources>
