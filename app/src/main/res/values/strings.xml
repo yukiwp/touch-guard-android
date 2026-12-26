@@ -29,4 +29,5 @@
 <string name="tile_active">画面消灯で終了</string>
 <string name="tile_idle">タップして開始</string>
 <string name="tile_added">タイルの追加を要求しました。表示された確認画面で追加してください。</string>
+<string name="unlocked">タッチロックを解除しました</string>
 </resources>

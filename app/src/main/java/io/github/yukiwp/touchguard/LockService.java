@@ -27,7 +27,10 @@ public final class LockService extends Service {
         if (!running || power == null || !power.isInteractive() || (keyguard != null && keyguard.isKeyguardLocked()) || !Settings.canDrawOverlays(this)) { shutdown(); return; }
         try {
             overlay = new StrokeView(this, stroke -> {
-                if (GestureMatcher.matches(template, stroke)) shutdown();
+                if (GestureMatcher.matches(template, stroke)) {
+                    Toast.makeText(this, R.string.unlocked, Toast.LENGTH_SHORT).show();
+                    shutdown();
+                }
             });
             WindowManager.LayoutParams params = new WindowManager.LayoutParams(
                 WindowManager.LayoutParams.MATCH_PARENT, WindowManager.LayoutParams.MATCH_PARENT,
